@@ -1,134 +1,166 @@
 {
-  "lastScraped": "Nov 23, 2026",
-  "timestamp": "2026-11-23T20:50:27.484Z",
+  "lastScraped": "Nov 30, 2026",
+  "timestamp": "2026-11-30T21:55:51.607Z",
   "syncFrequency": "Updated Weekly via GitHub Actions",
   "articleCount": 16,
   "articles": [
     {
-      "id": "boudoir-understanding-generative-restyle-and-relig",
-      "title": "Understanding Generative Restyle and Relight in Photoshop",
+      "id": "boudoir-why-a-500-portrait-session-can-pay-just-62",
+      "title": "Why a $500 Portrait Session Can Pay Just $62.50 an Hour",
       "source": "Fstoppers",
       "sourceIcon": "F",
-      "date": "Nov 23, 2026",
-      "rawDate": "2026-11-23T17:03:01.000Z",
-      "readTime": "9 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/photoshop/understanding-generative-restyle-and-relight-photoshop-905549?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "The only time I use Photoshop these days is on those rare occasions when Lightroom can't handle my editing and retouching needs. At this year's Adobe MAX, three tools were announced to give photographers more control ove…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-how-the-chiefs-team-photographer-lights-po",
-      "title": "How the Chiefs' Team Photographer Lights Portraits in Open Shade and Full Sun",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Nov 23, 2026",
-      "rawDate": "2026-11-23T14:03:02.000Z",
-      "readTime": "9 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/education/how-chiefs-team-photographer-lights-portraits-open-shade-and-full-sun-905634?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Shooting portraits on location means you rarely get to pick your light, and a dim tunnel, an industrial corner in full sun, and a patch of open shade can all show up within the same hour. Bringing Westcott's FJ strobes i…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-why-photos-from-sigma-s-85mm-f-1-2-are-get",
-      "title": "Why Photos From Sigma's 85mm f/1.2 Are Getting Mistaken for AI",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Nov 23, 2026",
-      "rawDate": "2026-11-23T12:03:02.000Z",
+      "date": "Nov 30, 2026",
+      "rawDate": "2026-11-30T10:03:02.000Z",
       "readTime": "8 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/gear/why-photos-sigmas-85mm-f12-are-getting-mistaken-ai-905633?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "An 85mm f/1.2 is one of the most sought-after portrait lenses you can own, and for Sony E and L-mount, autofocus options at that focal length have mostly stopped at f/1.4. The extra brightness changes how a face separate…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-4-fixes-for-black-and-white-portraits-that",
-      "title": "4 Fixes for Black and White Portraits That Look Flat",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Nov 22, 2026",
-      "rawDate": "2026-11-22T14:03:01.000Z",
-      "readTime": "8 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/education/4-fixes-black-and-white-portraits-look-flat-905630?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Converting a portrait to black and white is supposed to make it feel classic and timeless, but often the result just looks flat. Once color is gone, the image has to carry its mood through light, tonality, expression, an…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-is-acdsee-photo-studio-ultimate-2027-worth",
-      "title": "Is ACDSee Photo Studio Ultimate 2027 Worth It for Working Photographers?",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Nov 21, 2026",
-      "rawDate": "2026-11-21T19:03:01.000Z",
-      "readTime": "9 min read",
       "category": "Industry Insights",
-      "url": "https://fstoppers.com/reviews/acdsee-photo-studio-ultimate-2027-worth-it-working-photographers-905611?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "If you pay for Adobe's photography bundle every month, ACDSee Photo Studio Ultimate 2027 deserves a look. This new release packs a ton of new generative AI features along with some fancy culling options too. I reviewed a…",
+      "url": "https://fstoppers.com/business/why-500-portrait-session-can-pay-just-6250-hour-905707?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "ChatGPT can now produce a passable portrait of someone who never set foot in a studio, and plenty of people who shoot for money are quietly wondering what that does to their rates. If you take paid work, the answer shape…",
       "keyPoints": [
         "Published by Fstoppers under Industry Insights",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-ai-retouching-where-should-wedding-photogr",
-      "title": "AI Retouching: Where Should Wedding Photographers Draw the Line?",
+      "id": "boudoir-fall-children-s-portrait-photography-tutor",
+      "title": "Fall Children’s Portrait Photography Tutorial",
       "source": "SLR Lounge",
       "sourceIcon": "S",
-      "date": "Nov 21, 2026",
-      "rawDate": "2026-11-21T00:08:43.000Z",
-      "readTime": "9 min read",
+      "date": "Nov 30, 2026",
+      "rawDate": "2026-11-30T06:06:53.000Z",
+      "readTime": "5 min read",
       "category": "Industry Insights",
-      "url": "https://www.slrlounge.com/ai-retouching-where-should-wedding-photographers-draw-the-line/",
-      "excerpt": "When a couple opens their gallery, they’re looking for the day they actually lived, not a better-looking version of someone else’s. That’s the tension every wedding photographer now sits inside. AI can wipe out a distrac…",
+      "url": "https://www.slrlounge.com/how-to-create-rich-moody-autumn-portraits/",
+      "excerpt": "We're going to create a rich, Autumn-toned portrait, from start to finish.",
       "keyPoints": [
         "Published by SLR Lounge under Industry Insights",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-led-lighting-for-videographers-is-now-chea",
-      "title": "LED Lighting For Videographers Is Now Cheap And Incredible",
+      "id": "boudoir-7-full-frame-primes-under-400-that-punch-a",
+      "title": "7 Full Frame Primes Under $400 That Punch Above Their Price",
       "source": "Fstoppers",
       "sourceIcon": "F",
-      "date": "Nov 20, 2026",
-      "rawDate": "2026-11-20T20:27:58.000Z",
-      "readTime": "9 min read",
+      "date": "Nov 28, 2026",
+      "rawDate": "2026-11-28T22:03:02.000Z",
+      "readTime": "8 min read",
       "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/gear/led-lighting-videographers-now-cheap-and-incredible-905612?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "It seems like every six months, cameras and lenses get more expensive. Lighting is the one part of the photo industry where prices keep falling, and every time I check new products, the prices are lower and the feature l…",
+      "url": "https://fstoppers.com/gear/7-full-frame-primes-under-400-punch-above-their-price-905337?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "These seven autofocus primes for full frame mirrorless cameras sell new for less than $400, and each one has lab results or specs that are hard to find at its price. They run from a 14mm ultra-wide to an 85mm portrait le…",
       "keyPoints": [
         "Published by Fstoppers under Lighting & Gear",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-why-the-same-lens-at-the-same-aperture-can",
-      "title": "Why the Same Lens at the Same Aperture Can Look Completely Different",
+      "id": "boudoir-i-ve-never-used-my-favorite-light-modifier",
+      "title": "I've Never Used My Favorite Light Modifier This Way",
       "source": "Fstoppers",
       "sourceIcon": "F",
-      "date": "Nov 20, 2026",
-      "rawDate": "2026-11-20T14:03:01.000Z",
+      "date": "Nov 28, 2026",
+      "rawDate": "2026-11-28T19:03:02.000Z",
       "readTime": "9 min read",
       "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/education/why-same-lens-same-aperture-can-look-completely-different-905607?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Plenty of photographers think background blur is a bit lazy, a way to hide the background and make a portrait look expensive, and often, it is. Knowing when a wide aperture adds something and when it only smears the back…",
+      "url": "https://fstoppers.com/lighting/ive-never-used-my-favorite-light-modifier-way-905690?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "Last week was a big holiday here in Puerto Rico, and every kid at my son's school showed up dressed as a jíbaro. So naturally, I built a tiny palm-frond set in my studio and photographed him. The two-light setup was pret…",
       "keyPoints": [
         "Published by Fstoppers under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-fixing-harsh-lighting-in-lightroom-where-l",
+      "title": "Fixing Harsh Lighting in Lightroom Where Light Modifiers Aren’t An Option",
+      "source": "SLR Lounge",
+      "sourceIcon": "S",
+      "date": "Nov 28, 2026",
+      "rawDate": "2026-11-28T01:44:38.000Z",
+      "readTime": "6 min read",
+      "category": "Lighting & Gear",
+      "url": "https://www.slrlounge.com/fixing-harsh-lighting-lightroom/",
+      "excerpt": "We are breaking down how to post-produce images taken in harsh lighting conditions to balance out the overall tone of the image, for those time light modifiers can't be used.",
+      "keyPoints": [
+        "Published by SLR Lounge under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-butch-cassidy-s-gang-sat-for-a-fort-worth-",
+      "title": "Butch Cassidy's Gang Sat for a Fort Worth Portrait in 1900, and the Pinkertons Cropped It for Wanted Posters",
+      "source": "Fstoppers",
+      "sourceIcon": "F",
+      "date": "Nov 27, 2026",
+      "rawDate": "2026-11-27T22:03:02.000Z",
+      "readTime": "9 min read",
+      "category": "Lighting & Gear",
+      "url": "https://fstoppers.com/historical/butch-cassidys-gang-sat-fort-worth-portrait-1900-and-pinkertons-cropped-it-905336?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "Pinkerton's National Detective Agency printed two photographs of George Parker on its Circular No. 2, issued from Denver on January 22, 1902. The one on the left, captioned \"First photograph taken July 15, 1894,\" is a Wy…",
+      "keyPoints": [
+        "Published by Fstoppers under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-godox-a2-review-off-camera-phone-lighting",
+      "title": "Godox A2 Review | Off-Camera (Phone) Lighting",
+      "source": "SLR Lounge",
+      "sourceIcon": "S",
+      "date": "Nov 27, 2026",
+      "rawDate": "2026-11-27T17:09:44.000Z",
+      "readTime": "9 min read",
+      "category": "Lighting & Gear",
+      "url": "https://www.slrlounge.com/godox-a2-review-off-camera-phone-lighting/",
+      "excerpt": "Although camera phones have gotten incredible in recent years, with amazing lenses and sensors, their biggest downfall has stayed undeniably bad: the phone flash. Yes, newer camera phones have lights or “flashes” built-i…",
+      "keyPoints": [
+        "Published by SLR Lounge under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-how-to-get-a-white-portrait-background-wit",
+      "title": "How to Get a White Portrait Background Without a Third Light",
+      "source": "Fstoppers",
+      "sourceIcon": "F",
+      "date": "Nov 27, 2026",
+      "rawDate": "2026-11-27T14:03:01.000Z",
+      "readTime": "8 min read",
+      "category": "Lighting & Gear",
+      "url": "https://fstoppers.com/education/how-get-white-portrait-background-without-third-light-905682?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "A white or light gray backdrop is the default for headshots, business portraits, and corporate work, and most two-light kits end up spending both heads on the subject. That leaves the background to land wherever it lands…",
+      "keyPoints": [
+        "Published by Fstoppers under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-nikon-z5iic-vs-z5ii-what-you-give-up-witho",
+      "title": "Nikon Z5IIC vs. Z5II: What You Give Up Without the Viewfinder",
+      "source": "Fstoppers",
+      "sourceIcon": "F",
+      "date": "Nov 26, 2026",
+      "rawDate": "2026-11-26T12:03:02.000Z",
+      "readTime": "8 min read",
+      "category": "Lighting & Gear",
+      "url": "https://fstoppers.com/gear/nikon-z5iic-vs-z5ii-what-give-without-viewfinder-905672?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "Nikon's Z5IIC takes most of the Z5II, removes the electronic viewfinder, and sells what's left for $1,396. If you've been saving for an affordable full frame body, you now have to decide whether composing on a rear scree…",
+      "keyPoints": [
+        "Published by Fstoppers under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-reblum-review-fast-natural-skin-retouching",
+      "title": "Reblum Review: Fast, Natural Skin Retouching for Portrait Photographers",
+      "source": "Shotkit",
+      "sourceIcon": "S",
+      "date": "Nov 26, 2026",
+      "rawDate": "2026-11-26T07:02:35.000Z",
+      "readTime": "6 min read",
+      "category": "Industry Insights",
+      "url": "https://shotkit.com/reblum-review/",
+      "excerpt": "I tested Reblum’s AI-powered skin retouching tools to see how much time they save portrait photographers and whether the results look natural.",
+      "keyPoints": [
+        "Published by Shotkit under Industry Insights",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
@@ -161,38 +193,6 @@
       "excerpt": "Discover PicWish AI, the AI image editor that aims to provide studio-level product pictures without the hassle or expense of a studio shoot.",
       "keyPoints": [
         "Published by Shotkit under Industry Insights",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-road-trip-posing-guide-10-creative-poses-i",
-      "title": "Road Trip Posing Guide: 10 Creative Poses Inside & Around Your Car",
-      "source": "Shotkit",
-      "sourceIcon": "S",
-      "date": "Nov 12, 2026",
-      "rawDate": "2026-11-12T20:00:19.000Z",
-      "readTime": "5 min read",
-      "category": "Posing & Direction",
-      "url": "https://shotkit.com/road-trip-posing-guide/",
-      "excerpt": "Make vacations more memorable with these creative poses for road trip photos taken in and around your car.",
-      "keyPoints": [
-        "Published by Shotkit under Posing & Direction",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-how-realistically-does-relight-ai-repositi",
-      "title": "How Realistically Does Relight AI Reposition Studio Lights?",
-      "source": "Shotkit",
-      "sourceIcon": "S",
-      "date": "Nov 10, 2026",
-      "rawDate": "2026-11-10T20:00:59.000Z",
-      "readTime": "5 min read",
-      "category": "Lighting & Gear",
-      "url": "https://shotkit.com/relight-ai-studio-lights/",
-      "excerpt": "Discover Relight AI, an AI-powered tool designed to improve lighting, fix shadows, and adjust exposure in photographs.",
-      "keyPoints": [
-        "Published by Shotkit under Lighting & Gear",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
