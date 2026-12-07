@@ -1,150 +1,134 @@
 {
-  "lastScraped": "Nov 30, 2026",
-  "timestamp": "2026-11-30T21:55:51.607Z",
+  "lastScraped": "Dec 7, 2026",
+  "timestamp": "2026-12-07T22:27:38.589Z",
   "syncFrequency": "Updated Weekly via GitHub Actions",
   "articleCount": 16,
   "articles": [
     {
-      "id": "boudoir-why-a-500-portrait-session-can-pay-just-62",
-      "title": "Why a $500 Portrait Session Can Pay Just $62.50 an Hour",
+      "id": "boudoir-microsoft-s-famous-1978-staff-photo-was-a-",
+      "title": "Microsoft's Famous 1978 Staff Photo Was a Free Portrait a Programmer Won in a Radio Contest",
       "source": "Fstoppers",
       "sourceIcon": "F",
-      "date": "Nov 30, 2026",
-      "rawDate": "2026-11-30T10:03:02.000Z",
-      "readTime": "8 min read",
+      "date": "Dec 6, 2026",
+      "rawDate": "2026-12-06T22:03:01.000Z",
+      "readTime": "9 min read",
       "category": "Industry Insights",
-      "url": "https://fstoppers.com/business/why-500-portrait-session-can-pay-just-6250-hour-905707?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "ChatGPT can now produce a passable portrait of someone who never set foot in a studio, and plenty of people who shoot for money are quietly wondering what that does to their rates. If you take paid work, the answer shape…",
+      "url": "https://fstoppers.com/historical/microsofts-famous-1978-staff-photo-was-free-portrait-programmer-won-radio-905345?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "Eleven people fill the frame in three tight rows against a mottled gray studio backdrop. Bill Gates, 23, sits in the bottom-left corner in a pale blue collared shirt, and Paul Allen, with a full beard, sits in the bottom…",
       "keyPoints": [
         "Published by Fstoppers under Industry Insights",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-fall-children-s-portrait-photography-tutor",
-      "title": "Fall Children’s Portrait Photography Tutorial",
-      "source": "SLR Lounge",
-      "sourceIcon": "S",
-      "date": "Nov 30, 2026",
-      "rawDate": "2026-11-30T06:06:53.000Z",
-      "readTime": "5 min read",
-      "category": "Industry Insights",
-      "url": "https://www.slrlounge.com/how-to-create-rich-moody-autumn-portraits/",
-      "excerpt": "We're going to create a rich, Autumn-toned portrait, from start to finish.",
-      "keyPoints": [
-        "Published by SLR Lounge under Industry Insights",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-7-full-frame-primes-under-400-that-punch-a",
-      "title": "7 Full Frame Primes Under $400 That Punch Above Their Price",
+      "id": "boudoir-how-to-refine-select-subject-with-camera-r",
+      "title": "How to Refine Select Subject With Camera Raw's Depth Range Mask",
       "source": "Fstoppers",
       "sourceIcon": "F",
-      "date": "Nov 28, 2026",
-      "rawDate": "2026-11-28T22:03:02.000Z",
-      "readTime": "8 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/gear/7-full-frame-primes-under-400-punch-above-their-price-905337?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "These seven autofocus primes for full frame mirrorless cameras sell new for less than $400, and each one has lab results or specs that are hard to find at its price. They run from a 14mm ultra-wide to an 85mm portrait le…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-i-ve-never-used-my-favorite-light-modifier",
-      "title": "I've Never Used My Favorite Light Modifier This Way",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Nov 28, 2026",
-      "rawDate": "2026-11-28T19:03:02.000Z",
+      "date": "Dec 6, 2026",
+      "rawDate": "2026-12-06T14:03:02.000Z",
       "readTime": "9 min read",
       "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/lighting/ive-never-used-my-favorite-light-modifier-way-905690?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Last week was a big holiday here in Puerto Rico, and every kid at my son's school showed up dressed as a jíbaro. So naturally, I built a tiny palm-frond set in my studio and photographed him. The two-light setup was pret…",
+      "url": "https://fstoppers.com/education/how-refine-select-subject-camera-raws-depth-range-mask-905770?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "Camera Raw's Depth Range mask used to work only on photos that already carried depth data, which usually meant a smartphone shot in portrait mode. It now builds a depth map from any photo, which turns distance from the l…",
       "keyPoints": [
         "Published by Fstoppers under Lighting & Gear",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-fixing-harsh-lighting-in-lightroom-where-l",
-      "title": "Fixing Harsh Lighting in Lightroom Where Light Modifiers Aren’t An Option",
+      "id": "boudoir-3-ways-to-shape-garage-door-light-for-poli",
+      "title": "3 Ways to Shape Garage Door Light for Polished Portraits",
+      "source": "Fstoppers",
+      "sourceIcon": "F",
+      "date": "Dec 6, 2026",
+      "rawDate": "2026-12-06T10:03:01.000Z",
+      "readTime": "7 min read",
+      "category": "Lighting & Gear",
+      "url": "https://fstoppers.com/education/3-ways-shape-garage-door-light-polished-portraits-905768?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "An open garage door is one of the largest soft light sources most photographers can get to, and it costs nothing. Light that size wraps a face evenly and puts big catch lights in the eyes, the look you'd otherwise get fr…",
+      "keyPoints": [
+        "Published by Fstoppers under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-fstoppers-buying-guides-60-guides-492-pick",
+      "title": "Fstoppers Buying Guides: 60 Guides, 492 Picks, and an Incredible Library of Gear Advice in One Place",
+      "source": "Fstoppers",
+      "sourceIcon": "F",
+      "date": "Dec 6, 2026",
+      "rawDate": "2026-12-06T02:15:54.000Z",
+      "readTime": "9 min read",
+      "category": "Lighting & Gear",
+      "url": "https://fstoppers.com/gear/buying-guides-60-guides-492-picks-and-incredible-library-gear-advice-one-place-905773?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "Fstoppers now has a buying guide for almost everything in your camera bag, plus plenty of what sits on your desk. There are 60 of them, running to about 300,000 words, which is longer than Moby-Dick. Together they make 4…",
+      "keyPoints": [
+        "Published by Fstoppers under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-how-to-scale-a-photography-business-key-co",
+      "title": "How to Scale a Photography Business | Key Concepts to Consider",
       "source": "SLR Lounge",
       "sourceIcon": "S",
-      "date": "Nov 28, 2026",
-      "rawDate": "2026-11-28T01:44:38.000Z",
-      "readTime": "6 min read",
+      "date": "Dec 4, 2026",
+      "rawDate": "2026-12-04T18:09:59.000Z",
+      "readTime": "9 min read",
+      "category": "Client Confidence",
+      "url": "https://www.slrlounge.com/how-to-scale-a-photography-business-key-concepts-to-consider/",
+      "excerpt": "Every growing photography business hits the same turning point. First you outsource editing. Then you bring on a second shooter, then an associate, and one day you realize you’re running a studio instead of a one-person …",
+      "keyPoints": [
+        "Published by SLR Lounge under Client Confidence",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-catholic-wedding-photography-a-step-by-ste",
+      "title": "Catholic Wedding Photography | A Step by Step Guide",
+      "source": "SLR Lounge",
+      "sourceIcon": "S",
+      "date": "Dec 3, 2026",
+      "rawDate": "2026-12-03T23:41:59.000Z",
+      "readTime": "9 min read",
       "category": "Lighting & Gear",
-      "url": "https://www.slrlounge.com/fixing-harsh-lighting-lightroom/",
-      "excerpt": "We are breaking down how to post-produce images taken in harsh lighting conditions to balance out the overall tone of the image, for those time light modifiers can't be used.",
+      "url": "https://www.slrlounge.com/critical-photography-moments-in-catholic-wedding-ceremonies/",
+      "excerpt": "During the transient moments of a wedding ceremony, a million thoughts are running through a photographer’s head, whether it is the right angle for each critical moment, the technical aspects of getting the right lightin…",
       "keyPoints": [
         "Published by SLR Lounge under Lighting & Gear",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-butch-cassidy-s-gang-sat-for-a-fort-worth-",
-      "title": "Butch Cassidy's Gang Sat for a Fort Worth Portrait in 1900, and the Pinkertons Cropped It for Wanted Posters",
+      "id": "boudoir-how-to-fix-a-4-light-portrait-setup-that-c",
+      "title": "How to Fix a 4-Light Portrait Setup That Comes Out Overexposed",
       "source": "Fstoppers",
       "sourceIcon": "F",
-      "date": "Nov 27, 2026",
-      "rawDate": "2026-11-27T22:03:02.000Z",
+      "date": "Dec 3, 2026",
+      "rawDate": "2026-12-03T12:03:01.000Z",
       "readTime": "9 min read",
       "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/historical/butch-cassidys-gang-sat-fort-worth-portrait-1900-and-pinkertons-cropped-it-905336?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Pinkerton's National Detective Agency printed two photographs of George Parker on its Circular No. 2, issued from Denver on January 22, 1902. The one on the left, captioned \"First photograph taken July 15, 1894,\" is a Wy…",
+      "url": "https://fstoppers.com/education/how-fix-4-light-portrait-setup-comes-out-overexposed-905746?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "A plain gray backdrop with clean edge light on hair and shoulders looks simple, but it usually means balancing four heads that all affect each other, with something like a Broncolor Focus 110 umbrella carrying the face. …",
       "keyPoints": [
         "Published by Fstoppers under Lighting & Gear",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-godox-a2-review-off-camera-phone-lighting",
-      "title": "Godox A2 Review | Off-Camera (Phone) Lighting",
+      "id": "boudoir-evoto-8-0-review-culling-editing-retouchin",
+      "title": "Evoto 8.0 Review | Culling, Editing & Retouching for Photo & Video",
       "source": "SLR Lounge",
       "sourceIcon": "S",
-      "date": "Nov 27, 2026",
-      "rawDate": "2026-11-27T17:09:44.000Z",
+      "date": "Dec 2, 2026",
+      "rawDate": "2026-12-02T18:34:13.000Z",
       "readTime": "9 min read",
-      "category": "Lighting & Gear",
-      "url": "https://www.slrlounge.com/godox-a2-review-off-camera-phone-lighting/",
-      "excerpt": "Although camera phones have gotten incredible in recent years, with amazing lenses and sensors, their biggest downfall has stayed undeniably bad: the phone flash. Yes, newer camera phones have lights or “flashes” built-i…",
+      "category": "Posing & Direction",
+      "url": "https://www.slrlounge.com/evoto-8-0-review-culling-editing-retouching-for-photo-video/",
+      "excerpt": "Photo editing workflows are getting more and more streamlined these days, even when you bounce between different devices and handle several steps in one place. That is what today’s Evoto 8.0 review is about: a major leap…",
       "keyPoints": [
-        "Published by SLR Lounge under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-how-to-get-a-white-portrait-background-wit",
-      "title": "How to Get a White Portrait Background Without a Third Light",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Nov 27, 2026",
-      "rawDate": "2026-11-27T14:03:01.000Z",
-      "readTime": "8 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/education/how-get-white-portrait-background-without-third-light-905682?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "A white or light gray backdrop is the default for headshots, business portraits, and corporate work, and most two-light kits end up spending both heads on the subject. That leaves the background to land wherever it lands…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-nikon-z5iic-vs-z5ii-what-you-give-up-witho",
-      "title": "Nikon Z5IIC vs. Z5II: What You Give Up Without the Viewfinder",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Nov 26, 2026",
-      "rawDate": "2026-11-26T12:03:02.000Z",
-      "readTime": "8 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/gear/nikon-z5iic-vs-z5ii-what-give-without-viewfinder-905672?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Nikon's Z5IIC takes most of the Z5II, removes the electronic viewfinder, and sells what's left for $1,396. If you've been saving for an affordable full frame body, you now have to decide whether composing on a rear scree…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
+        "Published by SLR Lounge under Posing & Direction",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
@@ -165,34 +149,50 @@
       ]
     },
     {
-      "id": "boudoir-aftershoot-vs-narrative-ai-culling-and-edi",
-      "title": "Aftershoot vs Narrative: AI Culling and Editing Compared",
-      "source": "Shotkit",
-      "sourceIcon": "S",
-      "date": "Nov 18, 2026",
-      "rawDate": "2026-11-18T11:00:16.000Z",
+      "id": "boudoir-baltimore-boudoir-photographer-nicole-grif",
+      "title": "Baltimore Boudoir Photographer Nicole Griffin Wins Boudoir Category in 2026 Best of Baltimore Weddings Readers’ Poll",
+      "source": "EIN Presswire",
+      "sourceIcon": "E",
+      "date": "Nov 16, 2026",
+      "rawDate": "2026-11-16T06:11:00.000Z",
       "readTime": "6 min read",
-      "category": "Posing & Direction",
-      "url": "https://shotkit.com/aftershoot-vs-narrative/",
-      "excerpt": "Aftershoot vs Narrative compared: AI culling speed, editing, retouching, workflow, features and pricing for wedding and portrait photographers.",
+      "category": "Industry Insights",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPblFxdThnbmhXWWVuc2huUURTS3kxenk5MmhxOHdGbWNQQjd2WDFhWXd6a0tUc2Zkd1BxZExxZ2h0ci16czdmYXIwUU45al9oaVNKQ1NkNWJ6QVdOTmFRZXB5WmF4N1ZmMG1RWkFMWTFBRDZOdzFoNllrMUl4S1hlMFZReGIxNF9xUkJ5MnNUNHZDdDVDc1A4NkpTRFhGV0V0d2VIY2JhQVRrZHNGN2pHSGhwQmJZT29JU1lNb0k1Q3k1ZjYtVUdzUFNndVBCVFkyNGdRc3ZNZFY2YkVJOU9PNmxaZ19GVjE5Ull2RzNYTFR3YUF6?oc=5",
+      "excerpt": "Baltimore Boudoir Photographer Nicole Griffin Wins Boudoir Category in 2026 Best of Baltimore Weddings Readers’ Poll EIN Presswire",
       "keyPoints": [
-        "Published by Shotkit under Posing & Direction",
+        "Published by EIN Presswire under Industry Insights",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-picwish-ai-review-can-it-replace-studio-pr",
-      "title": "PicWish AI Review: Can It Replace Studio Product Photography for E-Commerce?",
-      "source": "Shotkit",
-      "sourceIcon": "S",
-      "date": "Nov 17, 2026",
-      "rawDate": "2026-11-17T20:00:48.000Z",
-      "readTime": "6 min read",
+      "id": "boudoir-i-help-women-see-themselves-differently-sl",
+      "title": "'I help women see themselves differently': Sleaford photographer Sharon Mallinson",
+      "source": "LincolnshireWorld",
+      "sourceIcon": "L",
+      "date": "Nov 13, 2026",
+      "rawDate": "2026-11-13T08:00:00.000Z",
+      "readTime": "5 min read",
       "category": "Industry Insights",
-      "url": "https://shotkit.com/picwish-ai-review/",
-      "excerpt": "Discover PicWish AI, the AI image editor that aims to provide studio-level product pictures without the hassle or expense of a studio shoot.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcFl0MXU5RlBWZi1mNmdIMmtBLUsxLVNzQXlMeWc5SlNfZmxRa0pMVGN6bnVBTHJqUUQ0OGFaUVdHV0ZfRUxfSXJMSnlQbHpybmhqX1c2SFlLRk5aMjkzODJLWmszU2pZRHo3c3B4WkZnRGxOc3lmYXgzbXZzRXhaY3Z0VDEwSV9SOHM4TlVIaThHZw?oc=5",
+      "excerpt": "'I help women see themselves differently': Sleaford photographer Sharon Mallinson LincolnshireWorld",
       "keyPoints": [
-        "Published by Shotkit under Industry Insights",
+        "Published by LincolnshireWorld under Industry Insights",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-meet-lindsey-hahn-boudoir-branding-photogr",
+      "title": "Meet Lindsey Hahn | Boudoir + Branding Photographer",
+      "source": "SHOUTOUT LA",
+      "sourceIcon": "S",
+      "date": "Nov 3, 2026",
+      "rawDate": "2026-11-03T08:00:00.000Z",
+      "readTime": "4 min read",
+      "category": "Industry Insights",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xMDRYbXZiYlAtSWJxc09hTWg2bXNWb3lUYWNxM0o4OVNyRjN3aTRuRkVmY0NmQU9YbVlMRzFoYmtBQndGem50SmdYbDdBelRTaHluWkFUMFRCWG1FZi1OV013eDRDcHBxVmVzdG1ISEtJdGdHcFFlSHVQZw?oc=5",
+      "excerpt": "Meet Lindsey Hahn | Boudoir + Branding Photographer SHOUTOUT LA",
+      "keyPoints": [
+        "Published by SHOUTOUT LA under Industry Insights",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
