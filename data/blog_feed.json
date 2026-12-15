@@ -1,134 +1,102 @@
 {
-  "lastScraped": "Dec 7, 2026",
-  "timestamp": "2026-12-07T22:27:38.589Z",
+  "lastScraped": "Dec 15, 2026",
+  "timestamp": "2026-12-15T06:04:20.455Z",
   "syncFrequency": "Updated Weekly via GitHub Actions",
   "articleCount": 16,
   "articles": [
     {
-      "id": "boudoir-microsoft-s-famous-1978-staff-photo-was-a-",
-      "title": "Microsoft's Famous 1978 Staff Photo Was a Free Portrait a Programmer Won in a Radio Contest",
+      "id": "boudoir-a-photograph-of-three-children-identified-",
+      "title": "A Photograph of Three Children Identified an Unknown Gettysburg Soldier When His Widow Recognized a Copy",
       "source": "Fstoppers",
       "sourceIcon": "F",
-      "date": "Dec 6, 2026",
-      "rawDate": "2026-12-06T22:03:01.000Z",
-      "readTime": "9 min read",
-      "category": "Industry Insights",
-      "url": "https://fstoppers.com/historical/microsofts-famous-1978-staff-photo-was-free-portrait-programmer-won-radio-905345?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Eleven people fill the frame in three tight rows against a mottled gray studio backdrop. Bill Gates, 23, sits in the bottom-left corner in a pale blue collared shirt, and Paul Allen, with a full beard, sits in the bottom…",
-      "keyPoints": [
-        "Published by Fstoppers under Industry Insights",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-how-to-refine-select-subject-with-camera-r",
-      "title": "How to Refine Select Subject With Camera Raw's Depth Range Mask",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Dec 6, 2026",
-      "rawDate": "2026-12-06T14:03:02.000Z",
-      "readTime": "9 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/education/how-refine-select-subject-camera-raws-depth-range-mask-905770?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Camera Raw's Depth Range mask used to work only on photos that already carried depth data, which usually meant a smartphone shot in portrait mode. It now builds a depth map from any photo, which turns distance from the l…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-3-ways-to-shape-garage-door-light-for-poli",
-      "title": "3 Ways to Shape Garage Door Light for Polished Portraits",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Dec 6, 2026",
-      "rawDate": "2026-12-06T10:03:01.000Z",
-      "readTime": "7 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/education/3-ways-shape-garage-door-light-polished-portraits-905768?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "An open garage door is one of the largest soft light sources most photographers can get to, and it costs nothing. Light that size wraps a face evenly and puts big catch lights in the eyes, the look you'd otherwise get fr…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-fstoppers-buying-guides-60-guides-492-pick",
-      "title": "Fstoppers Buying Guides: 60 Guides, 492 Picks, and an Incredible Library of Gear Advice in One Place",
-      "source": "Fstoppers",
-      "sourceIcon": "F",
-      "date": "Dec 6, 2026",
-      "rawDate": "2026-12-06T02:15:54.000Z",
-      "readTime": "9 min read",
-      "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/gear/buying-guides-60-guides-492-picks-and-incredible-library-gear-advice-one-place-905773?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "Fstoppers now has a buying guide for almost everything in your camera bag, plus plenty of what sits on your desk. There are 60 of them, running to about 300,000 words, which is longer than Moby-Dick. Together they make 4…",
-      "keyPoints": [
-        "Published by Fstoppers under Lighting & Gear",
-        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
-      ]
-    },
-    {
-      "id": "boudoir-how-to-scale-a-photography-business-key-co",
-      "title": "How to Scale a Photography Business | Key Concepts to Consider",
-      "source": "SLR Lounge",
-      "sourceIcon": "S",
-      "date": "Dec 4, 2026",
-      "rawDate": "2026-12-04T18:09:59.000Z",
+      "date": "Dec 14, 2026",
+      "rawDate": "2026-12-14T22:03:01.000Z",
       "readTime": "9 min read",
       "category": "Client Confidence",
-      "url": "https://www.slrlounge.com/how-to-scale-a-photography-business-key-concepts-to-consider/",
-      "excerpt": "Every growing photography business hits the same turning point. First you outsource editing. Then you bring on a second shooter, then an associate, and one day you realize you’re running a studio instead of a one-person …",
+      "url": "https://fstoppers.com/historical/photograph-three-children-identified-unknown-gettysburg-soldier-when-his-widow-905352?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "Two boys and a girl sit in a row on a small albumen print that Philadelphia studios copied by the hundreds in the fall of 1863. The older boy wears a checked jacket, the younger one sits on a chair in the middle, and the…",
       "keyPoints": [
-        "Published by SLR Lounge under Client Confidence",
+        "Published by Fstoppers under Client Confidence",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-catholic-wedding-photography-a-step-by-ste",
-      "title": "Catholic Wedding Photography | A Step by Step Guide",
+      "id": "boudoir-this-maker-turns-vintage-cameras-into-one-",
+      "title": "This Maker Turns Vintage Cameras Into One-of-a-Kind Lamps",
+      "source": "PetaPixel",
+      "sourceIcon": "P",
+      "date": "Dec 14, 2026",
+      "rawDate": "2026-12-14T16:00:33.000Z",
+      "readTime": "7 min read",
+      "category": "Lighting & Gear",
+      "url": "https://petapixel.com/2026/12/14/this-maker-turns-vintage-cameras-into-one-of-a-kind-lamps/",
+      "excerpt": "Old cameras that can no longer take photographs are finding a new purpose as handmade table lamps through Afterlight, a creative project that transforms non-functional vintage cameras into one-of-a-kind lighting pieces. …",
+      "keyPoints": [
+        "Published by PetaPixel under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-natural-light-portrait-tips-use-hard-light",
+      "title": "Natural Light Portrait Tips | Use Hard Light to Shape the Body",
       "source": "SLR Lounge",
       "sourceIcon": "S",
-      "date": "Dec 3, 2026",
-      "rawDate": "2026-12-03T23:41:59.000Z",
-      "readTime": "9 min read",
+      "date": "Dec 14, 2026",
+      "rawDate": "2026-12-14T04:53:37.000Z",
+      "readTime": "6 min read",
       "category": "Lighting & Gear",
-      "url": "https://www.slrlounge.com/critical-photography-moments-in-catholic-wedding-ceremonies/",
-      "excerpt": "During the transient moments of a wedding ceremony, a million thoughts are running through a photographer’s head, whether it is the right angle for each critical moment, the technical aspects of getting the right lightin…",
+      "url": "https://www.slrlounge.com/natural-light-portrait-tips-use-hard-light-to-shape-the-body/",
+      "excerpt": "While many photographers tend to shy away from using harsh natural light in portraits, you can use it to dramatic effect to shape your subject's body.",
       "keyPoints": [
         "Published by SLR Lounge under Lighting & Gear",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-how-to-fix-a-4-light-portrait-setup-that-c",
-      "title": "How to Fix a 4-Light Portrait Setup That Comes Out Overexposed",
+      "id": "boudoir-how-to-shoot-3-christmas-portraits-with-sm",
+      "title": "How to Shoot 3 Christmas Portraits With Smoke, Fairy Lights, and Fake Snow in a Small Room",
       "source": "Fstoppers",
       "sourceIcon": "F",
-      "date": "Dec 3, 2026",
-      "rawDate": "2026-12-03T12:03:01.000Z",
-      "readTime": "9 min read",
+      "date": "Dec 13, 2026",
+      "rawDate": "2026-12-13T16:03:02.000Z",
+      "readTime": "8 min read",
       "category": "Lighting & Gear",
-      "url": "https://fstoppers.com/education/how-fix-4-light-portrait-setup-comes-out-overexposed-905746?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-      "excerpt": "A plain gray backdrop with clean edge light on hair and shoulders looks simple, but it usually means balancing four heads that all affect each other, with something like a Broncolor Focus 110 umbrella carrying the face. …",
+      "url": "https://fstoppers.com/education/how-shoot-3-christmas-portraits-smoke-fairy-lights-and-fake-snow-small-room-905912?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "A cramped spare room in December is a hard place to make a holiday portrait look like more than two people in sweaters. Smoke, fairy lights, and fake snow can turn that room into a scene, but each one brings its own trou…",
       "keyPoints": [
         "Published by Fstoppers under Lighting & Gear",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
     {
-      "id": "boudoir-evoto-8-0-review-culling-editing-retouchin",
-      "title": "Evoto 8.0 Review | Culling, Editing & Retouching for Photo & Video",
-      "source": "SLR Lounge",
-      "sourceIcon": "S",
-      "date": "Dec 2, 2026",
-      "rawDate": "2026-12-02T18:34:13.000Z",
+      "id": "boudoir-why-beauty-lighting-doesn-t-have-to-be-sof",
+      "title": "Why Beauty Lighting Doesn't Have to Be Soft",
+      "source": "Fstoppers",
+      "sourceIcon": "F",
+      "date": "Dec 12, 2026",
+      "rawDate": "2026-12-12T16:03:01.000Z",
       "readTime": "9 min read",
-      "category": "Posing & Direction",
-      "url": "https://www.slrlounge.com/evoto-8-0-review-culling-editing-retouching-for-photo-video/",
-      "excerpt": "Photo editing workflows are getting more and more streamlined these days, even when you bounce between different devices and handle several steps in one place. That is what today’s Evoto 8.0 review is about: a major leap…",
+      "category": "Lighting & Gear",
+      "url": "https://fstoppers.com/education/why-beauty-lighting-doesnt-have-be-soft-905886?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+      "excerpt": "Hard light has a reputation for being cruel to skin, so many beauty setups default to a big, soft source like a Broncolor Para and stop there. A small Broncolor P70 dish aimed at a face brings back the shadow shape, eye …",
       "keyPoints": [
-        "Published by SLR Lounge under Posing & Direction",
+        "Published by Fstoppers under Lighting & Gear",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-how-to-create-a-realistic-ai-headshot-phot",
+      "title": "How to Create a Realistic AI Headshot: Photography Tips for Better Results",
+      "source": "Shotkit",
+      "sourceIcon": "S",
+      "date": "Dec 9, 2026",
+      "rawDate": "2026-12-09T15:10:36.000Z",
+      "readTime": "6 min read",
+      "category": "Lighting & Gear",
+      "url": "https://shotkit.com/how-to-create-a-realistic-ai-headshot-photography-tips-for-better-results/",
+      "excerpt": "Learn how to create more realistic AI headshots with better reference photos, natural lighting, flattering camera angles, and careful portrait editing.",
+      "keyPoints": [
+        "Published by Shotkit under Lighting & Gear",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
@@ -151,16 +119,16 @@
     {
       "id": "boudoir-baltimore-boudoir-photographer-nicole-grif",
       "title": "Baltimore Boudoir Photographer Nicole Griffin Wins Boudoir Category in 2026 Best of Baltimore Weddings Readers’ Poll",
-      "source": "EIN Presswire",
+      "source": "EIN News",
       "sourceIcon": "E",
       "date": "Nov 16, 2026",
-      "rawDate": "2026-11-16T06:11:00.000Z",
-      "readTime": "6 min read",
+      "rawDate": "2026-11-16T08:00:00.000Z",
+      "readTime": "5 min read",
       "category": "Industry Insights",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPblFxdThnbmhXWWVuc2huUURTS3kxenk5MmhxOHdGbWNQQjd2WDFhWXd6a0tUc2Zkd1BxZExxZ2h0ci16czdmYXIwUU45al9oaVNKQ1NkNWJ6QVdOTmFRZXB5WmF4N1ZmMG1RWkFMWTFBRDZOdzFoNllrMUl4S1hlMFZReGIxNF9xUkJ5MnNUNHZDdDVDc1A4NkpTRFhGV0V0d2VIY2JhQVRrZHNGN2pHSGhwQmJZT29JU1lNb0k1Q3k1ZjYtVUdzUFNndVBCVFkyNGdRc3ZNZFY2YkVJOU9PNmxaZ19GVjE5Ull2RzNYTFR3YUF6?oc=5",
-      "excerpt": "Baltimore Boudoir Photographer Nicole Griffin Wins Boudoir Category in 2026 Best of Baltimore Weddings Readers’ Poll EIN Presswire",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVk9YdG5MQTdqSmV2U2FMaWJoT01nTkVibHhnMjZjdXVqU2Y0OTREYWFOZG5ncDZ4TFpuek5ORFdHb2w4empxWC1oSllRdnp5QTJwS0RQNGwtUW1GVnhRcG9NdlhGRGVnem9WWUNnR202WWdJMWVVeTVWM25SZ1pFeFMydHJGS1NkU3BaZVpTLTRuZmVVbmJyeWFxRkdpZHRGWFBIYTdyQndIUjZDVXVXUmhMWUhfM0tSQjdPZ2ZKa2c4WWRQaFNiRzFzVUc5T05YMEd5OHg2OGdybE5CZ3ZUOGZLLVc3ZFV3OU1wOE9B?oc=5",
+      "excerpt": "Baltimore Boudoir Photographer Nicole Griffin Wins Boudoir Category in 2026 Best of Baltimore Weddings Readers’ Poll EIN News",
       "keyPoints": [
-        "Published by EIN Presswire under Industry Insights",
+        "Published by EIN News under Industry Insights",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
@@ -193,6 +161,38 @@
       "excerpt": "Meet Lindsey Hahn | Boudoir + Branding Photographer SHOUTOUT LA",
       "keyPoints": [
         "Published by SHOUTOUT LA under Industry Insights",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-north-wales-photography-studio-seeks-10-br",
+      "title": "North Wales Photography Studio Seeks 10 Breakup Campaign Clients",
+      "source": "MyChesCo",
+      "sourceIcon": "M",
+      "date": "Oct 28, 2026",
+      "rawDate": "2026-10-28T07:00:00.000Z",
+      "readTime": "5 min read",
+      "category": "Industry Insights",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY1N5QWswS2V6Vzh4cHpWb1dNV25LZ1QycWVSbG1ndHByMU9abDcxcWJsM3lMQjVjZXFGWFk4ckRHR3A5Vk5BS2NJdGlqVkFuRWxlMXNYTmRJQXVxVldtUXVQUEEzb2JfUTJWLXdaTjNvdmpIVDYzajg2cmZkTU5xZk5Qd2NPWWwwYVpkUkRPSjFWQXhfQURobXd5SFZwZ21wYVlWLXVEdW9Hdw?oc=5",
+      "excerpt": "North Wales Photography Studio Seeks 10 Breakup Campaign Clients MyChesCo",
+      "keyPoints": [
+        "Published by MyChesCo under Industry Insights",
+        "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
+      ]
+    },
+    {
+      "id": "boudoir-after-the-breakup-comes-the-boudoir-pennsy",
+      "title": "After the Breakup Comes the Boudoir: Pennsylvania Photographer Seeks 10 People Ready for a Fresh Start",
+      "source": "PR Newswire",
+      "sourceIcon": "P",
+      "date": "Oct 20, 2026",
+      "rawDate": "2026-10-20T07:00:00.000Z",
+      "readTime": "5 min read",
+      "category": "Industry Insights",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQMDAtbHJvaFNGeTlrb1EwdGlJR1NFN2Q0b25HNk8zTUtteFFjRFlicmJzN01RbVVOeDVUd2FJbmlmNEkxODNBa0NnUEZldGpfOTV1eURoOExGa3NrMVNQeF9PN3ZhYUJQT2lDRGZDei13bnFjZ25TMEtJQ3dvUHpJTmdVMFpjLVo0MDVtVktGTEhYNTVPQ2paRE5pa2tqaDJ2ZUUyR0ZoSV9KWEdwTUpvQzV6d1dSUHYySFA0UENFRnp6am1jbDNPVGxtWFlnaGNwUzlyYTVDNkNNR0pOZVJoY2ptS1k4YThCUGF0cnNn?oc=5",
+      "excerpt": "After the Breakup Comes the Boudoir: Pennsylvania Photographer Seeks 10 People Ready for a Fresh Start PR Newswire",
+      "keyPoints": [
+        "Published by PR Newswire under Industry Insights",
         "Curated automatically via Badstyle weekly multi-feed RSS aggregator"
       ]
     },
